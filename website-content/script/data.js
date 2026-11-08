@@ -1,6 +1,12 @@
 export let articleListArray = 
 [
     {
+        title: "Pocket Mirror",
+        createdDate: "11/08/26",
+        topic: ["Pocket Mirror"],
+        mentioned: ["Little Goody Two Shoes", "LGTS"]
+    },
+    {
         title: "Dragon Quest II",
         createdDate: "11/01/26",
         topic: ["Dragon Quest", "Dragon Quest II", "DQ", "DQII"],
