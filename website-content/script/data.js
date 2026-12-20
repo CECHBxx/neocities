@@ -1,6 +1,12 @@
 export let articleListArray = 
 [
     {
+        title: "Parasite Eve",
+        createdDate: "12/19/26",
+        topic: ["Parasite Eve"],
+        mentioned: ["FFVII",]
+    },
+    {
         title: "A Link to The Past",
         createdDate: "12/17/26",
         topic: ["The Legend of Zelda: A Link to The Past", "The Legend of Zelda", "A Link to the Past", "ALTTP"],
